@@ -16,7 +16,7 @@ You can use PiCapes by following the steps starting from the [Getting Started](/
 ::: details Can I use PiCapes on older Minecraft versions?
 Yes! PiCapes can support all Minecraft versions, including older ones. First, you should always check if there's an version of [Cape Provider X](/getting-started/installation) for your Minecraft Version.
 
-If not, you can use the [ArcPi Proxy method](/other-guides/arcpi-proxy) to patch your client or mod to support PiCapes, which includes many older versions.
+If not, you can use the [ArcPi Patcher method](/getting-started/installation) to patch your client or mod to support PiCapes, which includes many older versions.
 :::
 
 ::: details Who can see my cape?
