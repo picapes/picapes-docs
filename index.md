@@ -11,7 +11,7 @@ hero:
   name: "Custom Minecraft Capes Made Easy"
   tagline: Flex Capes like never before!
   image:
-    src: /assets/homepage/player1.webp
+    src: /assets/homepage/player.webp
     alt: PiCapes player preview
   actions:
     - theme: brand
@@ -34,10 +34,10 @@ hero:
 features:
   - icon: <i class="fas fa-layer-group"></i>
     title: Universal Compatibility
-    details: PiCapes works on many minecraft versions! Works with both Cracked and Premium accounts.
+    details:  Supports a wide range of Minecraft versions, including Cracked and Premium accounts!
   - icon: <i class="fas fa-crown"></i>
     title: Premium Features
-    details: Completely free with optional premium features. Enjoy enhanced customization without breaking the bank.
+    details: Completely free with optional premium features. Enjoy enhanced customization at no extra cost.
   - icon: <i class="fas fa-headset"></i>
     title: Reliable Support
     details: Get help whenever you need it from our dedicated community and support team.

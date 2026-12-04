@@ -1,9 +1,16 @@
 # Cloudflare Pages based Redirects
 
+# Legal Pages
+/privacy /legal/privacy-policy 301
+/tos /legal/terms-of-service 301
+
 # Socials
 /discord https://dsc.gg/picapes 301
 /github https://github.com/picapes 301
 
 # Mod Related
+/mod https://modrinth.com/mod/cape-provider-x/ 301
+/patcher https://picapes.github.io/arcpi-patcher/ 301
+
 /changeCape https://catalog.picapes.syanic.org/ 301
 /capeChange https://catalog.picapes.syanic.org/ 301
