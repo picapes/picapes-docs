@@ -34,7 +34,7 @@ hero:
 features:
   - icon: <i class="fas fa-layer-group"></i>
     title: Universal Compatibility
-    details: PiCapes works on Fabric, and any Client using Optifine! Works with both Cracked and Premium accounts.
+    details: PiCapes works on many minecraft versions! Works with both Cracked and Premium accounts.
   - icon: <i class="fas fa-crown"></i>
     title: Premium Features
     details: Completely free with optional premium features. Enjoy enhanced customization without breaking the bank.

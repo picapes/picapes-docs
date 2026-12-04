@@ -10,8 +10,7 @@ const videoId = computed(() => theme.value.tutorialVideoId)
 This would guide you through the installation process of PiCapes.
 
 <div class="install-grid">
-  <div class="install-card featured">
-    <div class="install-header">
+<div class="install-card featured"><div class="install-header">
       <div class="install-title">
         <img src="/assets/docs/installation/fabric.png" alt="Fabric">
         <div>
@@ -20,15 +19,9 @@ This would guide you through the installation process of PiCapes.
         </div>
       </div>
     </div>
-    <p>
-      The recommended way to use PiCapes on modern Minecraft versions.
-    </p>
-    <a href="https://modrinth.com/mod/cape-provider-x/" target="_blank" class="install-btn">
-      Download Fabric Mod
-    </a>
-    <div class="install-meta">
-      for Minecraft Fabric 1.21.8 and above
-    </div>
+    <p>The recommended way to use PiCapes on modern Minecraft versions.</p>
+    <a href="https://modrinth.com/mod/cape-provider-x/" target="_blank" class="install-btn">Download Fabric Mod</a>
+    <div class="install-meta">for Minecraft Fabric 1.21.4 and above</div>
   </div>
 
   <div class="install-card">
@@ -36,20 +29,14 @@ This would guide you through the installation process of PiCapes.
       <div class="install-title">
         <img src="/assets/docs/installation/arcpi.png" alt="ArcPi Proxy">
         <div>
-          <h3>ArcPi Proxy</h3>
+          <h3>ArcPi Patcher</h3>
           <span class="tag secondary">For Other Minecraft Versions</span>
         </div>
       </div>
     </div>
-    <p>
-      Display PiCapes capes in various Minecraft clients without installing additional mods.
-    </p>
-    <a href="/other-guides/arcpi-proxy" class="install-btn secondary">
-      Setup Proxy
-    </a>
-    <div class="install-meta warning">
-      Animated Capes not supported.
-    </div>
+    <p>Add PiCapes support to other Minecraft versions by patching your existing mods or clients.</p>
+    <a href="https://picapes.github.io/arcpi-patcher/" target="blank" class="install-btn secondary">Use Patcher</a>
+    <div class="install-meta warning">*Animated Capes won't work.</div>
   </div>
 
 </div>

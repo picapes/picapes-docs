@@ -38,4 +38,4 @@ Ready to use PiCapes?
 Continue to the installation guide to set everything up.
 
 > [!TIP]
-> New users should start with the installation page.
+> New users should start with the [installation](/getting-started/installation) page.

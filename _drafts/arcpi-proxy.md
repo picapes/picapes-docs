@@ -1,3 +1,6 @@
+# We have drafted this page because we have stopped supporing Optifine proxy, use [Patcher](/getting-started/installation) instead
+---
+
 # ArcPi Proxy Guide
 
 ArcPi Proxy allows PiCapes capes to be displayed in clients that support OptiFine capes, including **OptiFine**, **1.8 PvP clients**, **[Fabric Capes mod](https://modrinth.com/mod/capes)**, and more. This makes it a useful option for older Minecraft versions and players who cannot use the PiCapes Fabric mod.

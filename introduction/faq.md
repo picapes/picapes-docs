@@ -14,11 +14,18 @@ You can use PiCapes by following the steps starting from the [Getting Started](/
 :::
 
 ::: details Can I use PiCapes on older Minecraft versions?
-Yes! PiCapes supports all Minecraft versions, including older ones. You can use the [ArcPi Proxy method](/other-guides/arcpi-proxy.md) to display your capes in clients that support OptiFine capes, which includes many older versions.
+Yes! PiCapes can support all Minecraft versions, including older ones. First, you should always check if there's an version of [Cape Provider X](/getting-started/installation) for your Minecraft Version.
+
+If not, you can use the [ArcPi Proxy method](/other-guides/arcpi-proxy) to patch your client or mod to support PiCapes, which includes many older versions.
 :::
 
 ::: details Who can see my cape?
-All other players that has either the PiCapes Fabric mod (Cape Provider X) or ArcPi Proxy installed can see your cape.
+All other players that has either the [Cape Provider X mod or a patched mod/client](/getting-started/installation) installed can see your cape.
+:::
+
+
+::: details My friend can't see my cape
+Your friend must have [Cape Provider X or a patched mod/client](/getting-started/installation) installed too in order to see your cape. It is not possible that people without ...
 :::
 
 ---
