@@ -1,0 +1,13 @@
+# Labymod Cape Converter
+Convert standard Minecraft capes with Elytra into the LabyMod Cape format. This tool automatically removes the Elytra section from the cape texture and converts it to the required format.
+
+**PiCapes recommends submitting capes without Elytra** for the best compatibility.
+
+<iframe
+  src="https://picapes-tools.pages.dev/labymod-cape-converter.html"
+  width="100%"
+  height="400"
+  frameborder="0"
+  style="border:0;background:transparent"
+  loading="lazy"
+></iframe>

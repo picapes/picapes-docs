@@ -76,13 +76,20 @@ export default defineConfig({
         items: [
           { text: 'Installing the Mod', link: '/getting-started/installation'},
           { text: 'Registering your Account', link: '/getting-started/registering-your-account' },
-          { text: 'Using the Dashboard', link: '/getting-started/using-the-dashboard' }
+          { text: 'Using the Dashboard', link: '/getting-started/using-the-dashboard' },
+          { text: 'Renewing your Account', link: '/getting-started/renewing-your-account' }
         ]
       },
       {
         text: 'Other Guides',
         items: [
           { text: 'PiCapes Events Setup', link: '/other-guides/picapes-event-setup' }
+        ]
+      },
+      {
+        text: 'Community Tools',
+        items: [
+          { text: 'Labymod Cape Converter', link: '/tools/labymod-cape-converter'}
         ]
       },
       {
