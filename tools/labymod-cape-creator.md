@@ -38,6 +38,7 @@ When you upload an image, it is automatically scaled to fit the width of the cap
 | **Smooth scaling** | Off by default, which keeps pixel art sharp when resized. Turn it on for photos or detailed artwork so resizing looks smoother. |
 | **Mirror edges (fill empty spots)** | Repeats your image in every direction, flipping every other copy so the seams line up. Use it to fill empty areas when the image is smaller than the cape or has been moved off-center. |
 | **Fix bottom part** | Fills in the cape's underside (the bottom face). If your image has an extra row of pixels below the standard cape area, that row is used. Otherwise, a mirrored copy of the cape's bottom front edge is used. |
+| **Back effect** | Changes how the back of the cape (the panel that faces away from the player) looks. **None** leaves it as is, **Blur** softens it, **Pixelate** turns it into large blocky pixels, **Black** fills it solid black, **Filler Color** fills it with your Filler Background color, and **Transparent** makes it see-through. |
 | **Flip horizontally** | Mirrors the image left to right. |
 | **Flip vertically** | Mirrors the image upside down. |
 | **Load skin** | Type a Minecraft username to load that player's skin in the 3D viewer, so you can see how the cape looks on your own character. This only changes the preview, not the cape file. |
