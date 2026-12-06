@@ -3,8 +3,6 @@ title: Introduction
 description: Learn what PiCapes is and how it works.
 ---
 
-
-
 <div class="intro-grid">
   <div>
 

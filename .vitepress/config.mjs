@@ -18,40 +18,7 @@ export default defineConfig({
     ['link', { rel: 'manifest', href: '/assets/favicons/site.webmanifest' }]
   ],
   vite: {
-    plugins: [
-      {
-        name: 'picapes-assets',
-        generateBundle() {
-          const assetsDir = fileURLToPath(new URL('../assets', import.meta.url))
-          const assets = []
-
-          const walk = (dir, prefix = '') => {
-            for (const name of readdirSync(dir)) {
-              const fullPath = resolve(dir, name)
-              const relPath = prefix ? `${prefix}/${name}` : name
-
-              if (statSync(fullPath).isDirectory()) {
-                walk(fullPath, relPath)
-              } else {
-                assets.push(relPath)
-              }
-            }
-          }
-
-          walk(assetsDir)
-
-          for (const asset of assets) {
-            const assetPath = resolve(assetsDir, asset)
-
-            this.emitFile({
-              type: 'asset',
-              fileName: `assets/${asset}`,
-              source: readFileSync(assetPath)
-            })
-          }
-        }
-      }
-    ]
+    plugins: []
   },
   themeConfig: {
     logo: '/assets/picapes-logo.png',
@@ -81,15 +48,15 @@ export default defineConfig({
         ]
       },
       {
-        text: 'Other Guides',
-        items: [
-          { text: 'PiCapes Events Setup', link: '/other-guides/picapes-event-setup' }
-        ]
-      },
-      {
         text: 'Community Tools',
         items: [
           { text: 'Labymod Cape Converter', link: '/tools/labymod-cape-converter'}
+        ]
+      },
+      {
+        text: 'Other Guides',
+        items: [
+          { text: 'PiCapes Events Setup', link: '/other-guides/picapes-event-setup' }
         ]
       },
       {
@@ -102,12 +69,12 @@ export default defineConfig({
     ],
 
     socialLinks: [
-      { icon: 'github', link: 'https://github.com/picapes' },
-      { icon: 'discord', link: 'https://dsc.gg/picapes' }
+      { icon: 'github', link: '/github' },
+      { icon: 'discord', link: '/discord' }
     ],
 
     footer: {
-      message: '<a href="https://www.youtube.com/@syanicxd" target="_blank"><i class="fa-brands fa-youtube"></i> YouTube</a> ・ <a href="https://dsc.gg/picapes" target="_blank"><i class="fa-brands fa-discord"></i> Discord</a> ・ <a href="https://github.com/picapes" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a> ・ <a href="/legal/terms-of-service">Terms of Service</a> ・ <a href="/legal/privacy-policy">Privacy Policy</a>',
+      message: '<a href="/youtube" target="_blank"><i class="fa-brands fa-youtube"></i> YouTube</a> ・ <a href="/discord" target="_blank"><i class="fa-brands fa-discord"></i> Discord</a> ・ <a href="/github" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a> ・ <a href="/legal/terms-of-service">Terms of Service</a> ・ <a href="/legal/privacy-policy">Privacy Policy</a>',
       copyright: `© PiCapes ${new Date().getFullYear()}. All Rights Reserved - Not affiliated with Mojang Studios`
     }
   }

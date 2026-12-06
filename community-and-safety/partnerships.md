@@ -1,1 +1,4 @@
-(to be written soon)
+# Partnerships
+
+> [!INFO]
+> To be written soon..
