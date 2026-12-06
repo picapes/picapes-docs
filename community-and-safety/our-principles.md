@@ -8,7 +8,7 @@ The entire backend, this website, the Discord server, even what you're reading, 
 
 It is maintained to this day with the help of many dedicated volunteers and staff, and _**PiCapes simply wouldn't exist without them**_. Their time, effort, and care keep this community running, and we're deeply grateful for every one of them. ❤
 
-We don't run this project to make money. Any income simply covers server costs and keeps the project going. Any extra is usually spent on other similar projects, like [Syanic Launcher](https://github.com/syaniclauncher) or Charity (Planned in future).
+We don't run this project to make money. Any income simply covers server costs and keeps the project going. Any extra is usually spent on other similar projects, like [Syanic Launcher](https://github.com/syaniclauncher) or Charity (Planned soon).
 
 Special features like animated capes are part of Tier 3, which you can unlock by inviting friends or by paying. This keeps them exclusive, helps the community grow, and covers our server costs. If we only wanted to earn money, we would have made it paid-only, but we didn't.
 

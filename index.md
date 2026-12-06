@@ -25,11 +25,13 @@ hero:
     - theme: alt
       icon: <i class="fas fa-swatchbook"></i>
       text: Visit Catalog Dashboard
-      link: '/catalog'
+      link: /catalog
+      target: _blank
     - theme: alt
       icon: <i class="fab fa-discord"></i>
       text: Join Discord
       link: /discord
+      target: _blank
 
 features:
   - icon: <i class="fas fa-layer-group"></i>
