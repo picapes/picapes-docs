@@ -15,10 +15,10 @@ Special features like animated capes are part of Tier 3, which you can unlock by
 PiCapes initially started in 2024 as an **inspiration from the OG Rumble Capes**, which sadly had shut down due to financial issues. Since then, PiCapes itself went through plenty of setbacks and learning along the way to bring this project alive.
 
 ::: details Some words from the Rumble Capes owner
-![Rumble Capes Discord Shutdown Announcement](/assets/docs/screenshots/rumble_shutdown_dc_ss.png)
+![sceenshot from discord dms](/assets/docs/screenshots/rumble_shutdown_dc_ss.png)
 :::
 
-Also, **We have zero interest in collecting your data.** As stated in our [Privacy Policy](/privacy), we only collect the bare minimum that you provide and that is required for the service to work for you.
+Also, **We have zero interest in collecting your data.** As stated in our [Privacy Policy](/legal/privacy-policy), we only collect the bare minimum that you provide and that is required for the service to work for you.
 
 We'll always announce major changes, like pricing, tiers, or ownership, before they happen, so nothing catches you by surprise.
 
