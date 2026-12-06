@@ -32,8 +32,10 @@ const partners = [
 .partners-wrapper { overflow: hidden; padding: 0 1rem 1rem; mask-image: linear-gradient(to right, transparent, white 10%, white 90%, transparent); -webkit-mask-image: linear-gradient(to right, transparent, white 10%, white 90%, transparent); }
 .partners-track { display: flex; width: max-content; will-change: transform; animation: partners-scroll 35s linear infinite !important; }
 .partners-group { display: flex; flex-shrink: 0; gap: 1.25rem; padding-right: 1.25rem; }
-.partners-wrapper:hover .partners-track,
-.partners-wrapper:focus-within .partners-track { animation-play-state: paused !important; }
+@media (hover: hover) {
+  .partners-wrapper:hover .partners-track { animation-play-state: paused !important; }
+}
+.partners-wrapper:has(.partner-card:focus-visible) .partners-track { animation-play-state: paused !important; }
 .partner-card { display: flex; flex: 0 0 240px; flex-direction: column; align-items: center; box-sizing: border-box; min-height: 230px; padding: 1.4rem; border-radius: 16px; background: var(--vp-c-bg-soft); color: inherit !important; text-decoration: none; transition: transform .2s ease; }
 .partner-card img { width: 64px; height: 64px; margin-bottom: 1rem; border-radius: 50%; object-fit: contain; }
 .partner-card h3 { margin: 0 0 .5rem; font-size: 1rem; font-weight: 600; }
