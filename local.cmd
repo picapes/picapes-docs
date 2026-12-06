@@ -1,2 +1,2 @@
 @echo off
-npx vitepress dev
+npx vitepress dev --host 0.0.0.0

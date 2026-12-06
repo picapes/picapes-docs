@@ -51,7 +51,8 @@ export default defineConfig({
       {
         text: 'Community Tools',
         items: [
-          { text: 'Labymod Cape Converter', link: '/tools/labymod-cape-converter'}
+          { text: 'Labymod Cape Creator', link: '/tools/labymod-cape-creator'},
+          { text: 'Labymod Cape Converter', link: '/tools/labymod-cape-converter' },
         ]
       },
       {
