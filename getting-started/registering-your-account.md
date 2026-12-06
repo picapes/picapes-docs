@@ -4,7 +4,7 @@
 
 Before using PiCapes, you need to link your Minecraft account to PiCapes.
 
-1. Join the [PiCapes Discord server](https://dsc.gg/picapes).
+1. Join the [PiCapes Discord server](/discord).
 
 2. Open the `⚡・machine` channel.
 

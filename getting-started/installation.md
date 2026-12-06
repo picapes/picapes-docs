@@ -20,7 +20,7 @@ This would guide you through the installation process of PiCapes.
       </div>
     </div>
     <p>The recommended way to use PiCapes on modern Minecraft versions.</p>
-    <a href="https://modrinth.com/mod/cape-provider-x/" target="_blank" class="install-btn">Download Fabric Mod</a>
+    <a href="/mod" target="_blank" class="install-btn">Download Fabric Mod</a>
     <div class="install-meta">for Minecraft Fabric 1.21.4 and above</div>
   </div>
 
@@ -35,7 +35,7 @@ This would guide you through the installation process of PiCapes.
       </div>
     </div>
     <p>Add PiCapes support to other Minecraft versions by patching your existing mods or clients.</p>
-    <a href="https://picapes.github.io/arcpi-patcher/" target="blank" class="install-btn secondary">Use Patcher</a>
+    <a href="/patcher" target="blank" class="install-btn secondary">Use Patcher</a>
     <div class="install-meta warning">*Animated Capes won't work.</div>
   </div>
 
@@ -43,7 +43,7 @@ This would guide you through the installation process of PiCapes.
 
 After installation, the next step is to [register your Minecraft account](/getting-started/registering-your-account).
 
-PiCapes runs entirely through our Discord bot, so if you're not already in the server, make sure you [join](https://dsc.gg/picapes) before you install. If you need more help, simply watch the tutorial below.
+PiCapes runs entirely through our Discord bot, so if you're not already in the server, make sure you [join](/discord) before you install. If you need more help, simply watch the tutorial below.
 
 <div class="video-container">
   <iframe

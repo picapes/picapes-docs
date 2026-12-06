@@ -25,11 +25,11 @@ hero:
     - theme: alt
       icon: <i class="fas fa-swatchbook"></i>
       text: Visit Catalog Dashboard
-      link: 'https://catalog.picapes.syanic.org/'
+      link: '/catalog'
     - theme: alt
       icon: <i class="fab fa-discord"></i>
       text: Join Discord
-      link: https://dsc.gg/picapes
+      link: /discord
 
 features:
   - icon: <i class="fas fa-layer-group"></i>
