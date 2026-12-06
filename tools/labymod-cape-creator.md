@@ -33,8 +33,8 @@ When you upload an image, it is automatically scaled to fit the width of the cap
 | Option | What it does |
 | --- | --- |
 | **Upload image** | Choose an image file from your device to use as the cape design. |
-| **Background color** | Pick the color used to fill the cape behind your image. Useful if your image has transparent areas or doesn't cover the whole canvas. |
-| **Background visible** | Turns the background color on or off. When off, the cape stays transparent wherever your image doesn't cover it. |
+| **Filler Background color** | Pick the color used to fill the cape behind your image. Useful if your image has transparent areas or doesn't cover the whole canvas. |
+| **Filler Background visible** | Turns the background color on or off. When off, the cape stays transparent wherever your image doesn't cover it. |
 | **Smooth scaling** | Off by default, which keeps pixel art sharp when resized. Turn it on for photos or detailed artwork so resizing looks smoother. |
 | **Mirror edges (fill empty spots)** | Repeats your image in every direction, flipping every other copy so the seams line up. Use it to fill empty areas when the image is smaller than the cape or has been moved off-center. |
 | **Fix bottom part** | Fills in the cape's underside (the bottom face). If your image has an extra row of pixels below the standard cape area, that row is used. Otherwise, a mirrored copy of the cape's bottom front edge is used. |
@@ -43,8 +43,7 @@ When you upload an image, it is automatically scaled to fit the width of the cap
 | **Load skin** | Type a Minecraft username to load that player's skin in the 3D viewer, so you can see how the cape looks on your own character. This only changes the preview, not the cape file. |
 | **Download cape** | Saves the finished cape. |
 
-::: tip
-While editing, the canvas shows your image slightly see-through so you can line it up with the template. The downloaded file is always fully opaque, so it won't look faded.
-:::
+> [!NOTE] 💡 TIP
+> While editing, the canvas shows your image slightly see-through so you can line it up with the template. The downloaded file is always fully opaque, so it won't look faded.
 
 Once you're happy with your design, click **Download cape** and export your finished cape. It's ready to be submitted to PiCapes!
