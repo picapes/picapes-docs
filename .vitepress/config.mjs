@@ -62,6 +62,14 @@ export default defineConfig({
         ]
       },
       {
+        text: 'Community & Safety',
+        items: [
+          { text: 'Our Principles', link: '/community-and-safety/our-principles' },
+          { text: 'Apply for Partnerships', link: '/community-and-safety/partnerships' },
+          { text: 'Apply for Staff', link: '/community-and-safety/apply-for-staff' }
+        ]
+      },
+      {
         text: 'Legal',
         items: [
           { text: 'Terms of Service', link: '/legal/terms-of-service' },
