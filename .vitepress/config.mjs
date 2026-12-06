@@ -18,6 +18,7 @@ export default defineConfig({
     ['link', { rel: 'manifest', href: '/assets/favicons/site.webmanifest' }]
   ],
   ignoreDeadLinks: true,
+  cleanUrls: true,
   vite: {
     plugins: []
   },
