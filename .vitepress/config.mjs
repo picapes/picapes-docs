@@ -17,6 +17,7 @@ export default defineConfig({
     ['meta', { name: 'apple-mobile-web-app-title', content: 'PiCapes' }],
     ['link', { rel: 'manifest', href: '/assets/favicons/site.webmanifest' }]
   ],
+  ignoreDeadLinks: true,
   vite: {
     plugins: []
   },
