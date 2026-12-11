@@ -71,7 +71,7 @@ PiCapes runs entirely through our Discord bot, so if you're not already in the s
 .tag{display:inline-flex;align-items:center;padding:4px 10px;margin-top:6px;border-radius:999px;background:rgba(46,160,67,.15);color:#3fb950;font-size:.75rem;font-weight:600}
 .tag.secondary{background:rgba(120,120,120,.15);color:var(--vp-c-text-2)}
 .install-card p{margin:0 0 20px;color:var(--vp-c-text-2);line-height:1.7}
-.install-btn{display:flex;align-items:center;justify-content:center;height:42px;border-radius:10px;background:var(--vp-c-brand-1);color:#fff!important;text-decoration:none!important;font-weight:600;transition:.15s}
+.install-btn{display:flex;align-items:center;justify-content:center;height:42px;border-radius:10px;background:var(--vp-c-brand-1);color:#fff!important;text-decoration:none!important;font:inherit;font-weight:600;transition:.15s}
 .install-btn:hover,.install-btn:focus,.install-btn:active{opacity:.9;text-decoration:none!important;color:#fff!important}
 .install-btn.secondary{background:var(--vp-c-default-soft)}
 .install-meta{margin-top:14px;font-size:.9rem;color:var(--vp-c-text-2)}
