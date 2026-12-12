@@ -41,7 +41,7 @@ This would guide you through the installation process of PiCapes.
         <button type="button" class="install-btn secondary" @click="open">Use Patcher</button>
       </template>
     </IframeModal>
-    <div class="install-meta warning">*Animated Capes won't work.</div>
+    <div class="install-meta warning">*Animated Capes may not work.</div>
   </div>
 
 </div>
